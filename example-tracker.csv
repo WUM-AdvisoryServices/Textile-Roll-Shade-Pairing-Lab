@@ -1,0 +1,5 @@
+row_id,phase,scenario_code,eligible_units,numerator_units,guardrail_value,status,reason_code,routine_version,fictional
+EX-01,baseline,MOCK-01,4,2,34,valid,none,A,yes
+EX-02,baseline,MOCK-02,4,3,38,valid,none,A,yes
+EX-03,trial,MOCK-01,4,3,32,valid,none,B,yes
+EX-04,trial,MOCK-02,4,4,35,valid,none,B,yes
